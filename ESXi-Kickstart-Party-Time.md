@@ -1,6 +1,6 @@
 ## Currently supported versions
-vSphere ESXi 6.7 (and above)
-VCF 4.x (and above)
+* vSphere ESXi 6.7 (and above)
+* VCF 4.x (and above)
 
 ## How do I use it?
 
