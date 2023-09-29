@@ -1,3 +1,7 @@
+## Currently supported versions
+vSphere ESXi 6.7 (and above)
+VCF 4.x (and above)
+
 ## How do I use it?
 
 * For the most basic situation, you must edit a Kickstart file for each host and place it within a new \KS\ folder on the root of the ESXi ISO. I recommend naming these files by the host which they are configured to represent. Due to to some unique case sensitivity issues, always use ALL CAPS for filenames (_HOSTNAME.CFG_). For more robust situations, it is possible to have a single, more intelligent process whereby hosts can name themselves or perform other programmatic logic as necessary.  For the sake of this wiki, I'll stick to the basics. For those of you interested in some more 'fun' stuff, please peruse the samples in the repo or feel free to reach out to me directly.
