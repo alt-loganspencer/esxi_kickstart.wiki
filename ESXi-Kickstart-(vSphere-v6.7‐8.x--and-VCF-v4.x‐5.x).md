@@ -8,7 +8,7 @@
 * Once you have edited the file, placed it in the \KS\ folder, saved your new ISO... you may either mount it as a CDROM via IPMI or image a USB drive for physical mounting. You may add as many KS config files to an ISO as you'd like, within the bounds of storage of course (which is a shit-ton of files, to be fair).
 * Once the image is mounted, power on the server to boot from the chosen medium.  Once the ESXi Installer page loads (yellow + black color scheme), push SHIFT+O. NOTE: You will only have 8 seconds to do so.
 * This will open the advanced boot command.  At this point, you will see "cdromBoot runweasel" on the bottom line.
-* APPEND " ks=cdrom:/KS/HOSTNAME.CFG" OR " ks=usb:/KS/HOSTNAME.CFG" (depending on your chosen media).
+* APPEND " ks=cdrom:/KS/HOSTNAME.CFG" OR " ks=usb:/KS/HOSTNAME.CFG" (depending on your chosen media) NOTE: For some hardware types, ks=file:/KS/HOSTNAME.CFG will need to be used as it will just used whatever file system is mounted to ignited.
 * Press ENTER
 
 [Official Documentation on Kickstart file options](https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.esxi.upgrade.doc/GUID-61A14EBB-5CF3-43EE-87EF-DB8EC6D83698.html)
