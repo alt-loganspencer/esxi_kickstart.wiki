@@ -1,7 +1,7 @@
 ## Currently supported versions
 * vSphere ESXi 6.7 (and above)
 * VCF 4.x (and above)
-# Note: The Bootloader for ESXi 8 appears to be broken.  To work around this, copy the BOOTX64.EFI from a 7.X version and place it in your ../EFI/BOOT/ directory for your ESXi install.
+* Note: The Bootloader for ESXi 8 appears to be broken.  To work around this, copy the BOOTX64.EFI from a 7.X version and place it in your ../EFI/BOOT/ directory for your ESXi install.
 
 ## How do I use it?
 
