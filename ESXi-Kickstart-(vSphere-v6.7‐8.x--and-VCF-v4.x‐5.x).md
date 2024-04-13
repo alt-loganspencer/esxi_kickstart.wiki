@@ -1,6 +1,7 @@
 ## Currently supported versions
 * vSphere ESXi 6.7 (and above)
 * VCF 4.x (and above)
+# Note: The Bootloader for ESXi 8 appears to be broken.  To work around this, copy the BOOTX64.EFI from a 7.X version and place it in your ../EFI/BOOT/ directory for your ESXi install.
 
 ## How do I use it?
 
@@ -15,9 +16,10 @@
 
 ## Advanced Usage
 
-* It is possible to use a modified ISOLINUX.CFG file (found in the root of the ISO) to provide a boot menu which allows selection of a kicstart file without manually typing in the ks= path.  I've provided an example in the 'kickstart' folder of the repo.
+* It is possible to use a modified ISOLINUX.CFG file (found in the root of the ISO) to provide a boot menu which allows selection of a kickstart file without manually typing in the ks= path.  I've provided an example in the 'kickstart' folder of the repo.  Note: the ISOLINUX.CFG file is only used for BIOS booting, not EFI.
 * It is possible to hard code the ks file into the BOOT.CFG of the ISO to be completely touchless.
 * It is possible to use HTTP or PXE boot to install over network.
+* It is possible to boot more than one type/image of host with the same bootloader.  See official documentation around MBOOT.EFI.
 * For more details, please review the following doc: [Installing or Upgrading Hosts by Using a Script](https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.esxi.upgrade.doc/GUID-870A07BC-F8B4-47AF-9476-D542BA53F1F5.html)
 
 ## Nested ESXi
